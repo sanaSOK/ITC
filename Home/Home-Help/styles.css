@@ -1,0 +1,50 @@
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f3f4f6; color: #111; }
+.container { max-width: 960px; margin: 32px auto; padding: 0 16px; }
+.hero { background: #10b981; color: white; padding: 16px 24px; border-radius: 14px; }
+.hero h1 { margin: 0; font-size: 1.4rem; letter-spacing: 0.4px; }
+
+.stage {
+  background: white;
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  display: grid;
+  grid-template-columns: 100px 1fr 100px;
+  gap: 12px;
+  align-items: center;
+}
+.stage img {
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+.stage button {
+  height: 44px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.actions { margin-top: 12px; text-align: center; }
+.actions button {
+  border: 1px solid #d1d5db;
+  background: #fff;
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+.floors { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+.floors .floor-button {
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+}
+.hidden { visibility: hidden; pointer-events: none; }

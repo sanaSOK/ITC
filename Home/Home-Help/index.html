@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home (Frontend Mock)</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1 id="buildingTitle">Welcome</h1>
+    </header>
+
+    <section class="stage">
+      <button id="backButton" type="button" onclick="showPreviousImage()">Back</button>
+      <img id="mainImage" alt="Main preview">
+      <button id="nextButton" type="button" onclick="showNextImage()">Next</button>
+    </section>
+
+    <section class="actions">
+      <button id="chooseFloorButton" type="button">Choose Floor</button>
+    </section>
+
+    <section id="floorButtonsContainer" class="floors" style="display:none"></section>
+  </main>
+
+  <!-- Mock data: edit this file to change images & names -->
+  <script src="./mock-data.js"></script>
+  <!-- App logic -->
+  <script src="./script.js"></script>
+</body>
+</html>
